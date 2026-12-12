@@ -507,6 +507,7 @@ route ADD 192.179.18.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 192.179.20.0 MASK 255.255.252.0 0.0.0.0 :: rem youtube
 route ADD 192.179.24.0 MASK 255.255.254.0 0.0.0.0 :: rem youtube
 route ADD 192.179.26.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
+route ADD 192.179.29.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 192.179.30.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 192.179.38.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 193.109.164.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube

@@ -174,6 +174,7 @@ route ADD 108.160.169.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 108.160.170.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 108.160.172.0 MASK 255.255.254.0 0.0.0.0 :: rem youtube
 route ADD 108.177.8.0 MASK 255.255.248.0 0.0.0.0 :: rem youtube
+route ADD 108.177.93.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 108.177.96.0 MASK 255.255.254.0 0.0.0.0 :: rem youtube
 route ADD 108.177.98.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 108.177.103.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
@@ -496,8 +497,7 @@ route ADD 192.178.220.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 192.178.223.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 192.178.224.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 192.178.226.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
-route ADD 192.178.229.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
-route ADD 192.178.230.0 MASK 255.255.254.0 0.0.0.0 :: rem youtube
+route ADD 192.178.228.0 MASK 255.255.252.0 0.0.0.0 :: rem youtube
 route ADD 192.178.232.0 MASK 255.255.254.0 0.0.0.0 :: rem youtube
 route ADD 192.178.234.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
 route ADD 192.178.237.0 MASK 255.255.255.0 0.0.0.0 :: rem youtube
